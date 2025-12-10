@@ -15,6 +15,11 @@ const Home = () => (
           존야 타이밍 맞추기
         </button>
       </Link>
+      <Link to="/membership">
+        <button className="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded shadow">
+          멤버십 결제
+        </button>
+      </Link>
     </div>
   </div>
 );
