@@ -1,0 +1,21 @@
+# 환경 변수
+.env
+
+# 의존성
+node_modules/
+package-lock.json
+
+# 로그
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
